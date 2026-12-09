@@ -292,6 +292,24 @@
       "page": "https://github.com/ce-net/seven-lines#a-second-cell-ops-2026-11-21",
       "status": "partly",
       "note": "Recorded on a live system with three capped replicas: \"which cell is unhealthy?\" proposed restarting the stopped demo cell in 3.9 s, apply without a grant was refused, and with the grant the restart took 96 ms. The owner key was a demo key, so the passkey tap is not part of the proof."
+    },
+    {
+      "slug": "multi-agent-demo",
+      "name": "Multi-agent cell coordination lab",
+      "line": "Zero-CDN browser sandbox comparing market auctions, local gossip mesh, and central coordinators under 40% packet drop, split-brain partitions, 3x resource shocks, and Byzantine verifier quorums.",
+      "repo": "https://github.com/ce-net/ce-net.com",
+      "page": "https://ce-net.com/multi-agent-demo/",
+      "status": "works",
+      "note": "Live zero-CDN Canvas2D interactive sandbox on ce-net.com/multi-agent-demo/ with typed wire log and #for-ai-agents + #ce-agent-spec JSON-LD."
+    },
+    {
+      "slug": "integration-demo",
+      "name": "Enterprise integration & GPU compute mesh",
+      "line": "Zero-CDN browser simulator wrapping legacy ERP, CRM, payment, and factory MES systems into typed CE-Net cells with circuit breakers, schema guards, FP16/INT8/INT4 batching, and live GPU failover.",
+      "repo": "https://github.com/ce-net/ce-net.com",
+      "page": "https://ce-net.com/integration-demo/",
+      "status": "works",
+      "note": "Live zero-CDN Canvas2D interactive sandbox on ce-net.com/integration-demo/ with live P99 latency/GPU telemetry and #for-ai-agents + #ce-agent-spec JSON-LD."
     }
   ]
 }
